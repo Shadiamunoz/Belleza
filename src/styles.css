@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens (from the UI/UX spec) */
+:root {
+  --bg: #f3f2ea;
+  --card: #ffffff;
+  --surface: #dde2d3;
+  --accent: #b7c2ad;
+  --primary: #788b73;
+  --contrast: #465748;
+  --text: #344238;
+}
+
+/* Base styles: tipografía Montserrat y fondo de la landing */
+body {
+  font-family: "Montserrat", system-ui, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Anillo visible para teclado */
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
